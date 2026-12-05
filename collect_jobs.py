@@ -1,5 +1,3 @@
-import requests
-
 API_URL = "https://itpro.lk/api/v1/jobs"
 
 HEADERS = {
