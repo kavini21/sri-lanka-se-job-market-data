@@ -1,0 +1,306 @@
+id,title,description,type_id,category_id,location,company,website,views_count,created_on,collected_date
+16127,Cybersecurity Analyst,"<p><strong>WE ARE HIRING!</strong></p>
+<p>Are you passionate about cybersecurity, ethical hacking, and protecting digital systems? Join Kangaro Tech and become part of a growing technology team dedicated to building secure, reliable, and innovative software solutions.</p>
+<p>We are looking for a motivated and detail-oriented <strong>Cybersecurity Analyst</strong> to help strengthen the security of our applications, infrastructure, and digital environments.</p>
+<p><strong>Key Responsibilities</strong></p>
+<ul data-spread=""false"">
+<li>Monitor and analyze security events, threats, and vulnerabilities.</li>
+<li>Conduct vulnerability assessments and security testing.</li>
+<li>Perform basic penetration testing and security audits.</li>
+<li>Identify, investigate, and report potential security risks.</li>
+<li>Support application security reviews and secure coding practices.</li>
+<li>Assist with network, server, and cloud security monitoring.</li>
+<li>Participate in incident response and security investigation activities.</li>
+<li>Prepare security reports and technical documentation.</li>
+<li>Recommend security improvements and preventive measures.</li>
+<li>Stay updated on emerging cybersecurity threats and best practices.</li>
+</ul>
+<p><strong>Required Qualifications &amp; Skills</strong></p>
+<ul data-spread=""false"">
+<li>Diploma or Degree in Cybersecurity, Information Technology, Computer Science, or a related field.</li>
+<li>Basic understanding of networking, operating systems, and security principles.</li>
+<li>Knowledge of Linux and Windows environments.</li>
+<li>Understanding of web application security and OWASP Top 10.</li>
+<li>Familiarity with vulnerability assessment and penetration testing concepts.</li>
+<li>Basic knowledge of firewalls, access control, and security monitoring.</li>
+<li>Analytical thinking and problem-solving skills.</li>
+<li>Good communication and documentation skills.</li>
+<li>Willingness to continuously learn and improve technical knowledge.</li>
+</ul>
+<p><strong>Additional Advantages</strong></p>
+<ul data-spread=""false"">
+<li>Familiarity with tools such as Nmap, Burp Suite, Wireshark, and OWASP ZAP.</li>
+<li>Knowledge of cloud security (AWS, Azure, or DigitalOcean).</li>
+<li>Understanding of DevSecOps and CI/CD security.</li>
+<li>Relevant certifications such as CompTIA Security+, CEH, or Google Cybersecurity Certificate.</li>
+<li>Practical experience through personal projects, labs, or internships.</li>
+</ul>
+<p><strong>Who Can Apply?</strong></p>
+<ul data-spread=""false"">
+<li>Fresh graduates.</li>
+<li>Entry-level cybersecurity professionals.</li>
+<li>Candidates with relevant practical experience.</li>
+<li>Candidates who are passionate about cybersecurity and willing to grow with our team.</li>
+</ul>
+<p><strong>What We Offer</strong></p>
+<ul data-spread=""false"">
+<li>Opportunity to work on real-world software projects.</li>
+<li>Hands-on experience in application and infrastructure security.</li>
+<li>Continuous learning and professional development.</li>
+<li>Collaborative and supportive working environment.</li>
+<li>Career growth opportunities.</li>
+</ul>",1,44,76,Kangaro Tech,https://www.linkedin.com/company/kangaro-tech,133,2026-12-16 22:30:11,2026-12-17
+16125,Tosca Automation Specialist,"<p>We're Hiring &#8211; Tosca Automation Specialist</p>
+<p><strong>What we're looking for:</strong></p>
+<ul>
+<li>A bachelor&#8217;s / master&#8217;s degree in Information Technology, Computer Science, or equivalent is required</li>
+<li>A professional certification in Software testing &#8211; ISTQB (or) CSTE; Foundation level (Mandatory)Certification/Qualifications in Tricentis&#8217; Tosca Automated testing tools (Mandatory)</li>
+<li>Hands-on experience in other automation tools such as Verifix &amp; Selenium (Mandatory)</li>
+<li>Experience Junior: 3+ years of experience in automated test cases design is required.</li>
+<li>Preferably in the financial markets domain.</li>
+<li>Senior: 7+ years of experience in IT systems development and testing is required.</li>
+<li>Preferably in the financial markets domain.</li>
+<li>ISTQB certification, TestRail, JIRA, Tosca, Verifix, Selenium, Unix, SQL, JQL, MS-Office tools, Nasdaq Validator</li>
+</ul>
+<p>Apply now and be part of Team DirectFN</p>",1,39,79,DirectFN,https://directfn.lk/,66,2026-12-16 19:58:42,2026-12-17
+16124,Senior Lecturer - Department of Computer Systems Engineering,"<p>Sri Lanka Institute of Information Technology (SUIT) is a pioneer in Sri Lanka's higher education sector, offering a wide range of undergraduate and postgraduate degrees. SUIT is dedicated to delivering an exceptional student experience through its highly committed academic and non- academic staff who teach, mentor, guide, and support a vibrant community of nearly 25,000 students.</p>
+<p>The Faculty of Computing of Sri Lanka Institute of Information Technology is the home of more than 200 academic staff and an ever-growing cohort of undergraduate and postgraduate students.</p>
+<p>We are inviting highly qualified and dynamic individuals with a passion for teaching and research to join us as a Senior Lecturer at the Department of Computer Systems Engineering.</p>
+<p><strong>Senior Lecturer</strong></p>
+<p>Applicants must hold a four-year bachelor's degree in Cyber Security or related discipline with 1"" or 2nd class honours and a master's degree at (SLQF Level 10) or above.</p>
+<p>Applicants should have at least six years of demonstrated competence in research, teaching or industry practice after the bachelor's degree. A strong publication record in reputed journals and/or a dossier of significant contributions to professional practice is required. Knowledge and experience on Digital forensics will be added advantage.</p>
+<p>The selected candidates will play a key role in delivering undergraduate and postgraduate education in cyber security and related disciplines, developing industry-aligned curricula and laboratory facilities, supervising student research, advancing research collaborations and grant initiatives and establishing and strengthening partnerships with industry stakeholders in the field of cyber security.</p>
+<p>To apply, please send a detailed CV along with a cover letter and the contact details of 2 referees to academiccareers@sliit.lk clearly indicating the post applied for and ""Senior Lecturer - Department of Computer Systems Engineering"" in the title. The deadline for applications is 31"" December 2026. SLIIT offers a competitive salary and a benefits package commensurate with qualifications and experience.</p>",1,43,79,Sri Lanka Institute of Information Technology (SLIIT),https://sliit.lk,42,2026-12-16 19:56:21,2026-12-17
+16123,Full Stack Software Engineering Intern,"<p><strong>About Veyrion and the role.</strong></p>
+<p>We are a Sri Lanka-based B2B technology company building solutions in robotics, artificial intelligence, industrial IoT and digital twins. We work with manufacturing and industrial clients locally and internationally, delivering software and engineering systems that connect machines, data and people.</p>
+<p>We are looking for a motivated Software Engineering Intern to join our development team and contribute to real-world software projects. You will build frontend applications using React and Tailwind CSS and backend services using C# and .NET, working with SQL Server, PostgreSQL and Microsoft Azure.</p>
+<p>Working alongside experienced engineers, you will contribute to client applications and internal platforms, developing features end to end and gaining practical experience in professional software development.</p>
+<p><strong>Responsibilities</strong></p>
+<p>What you will work on.</p>
+<ul>
+<li>Build responsive and accessible user interfaces using React and Tailwind CSS.</li>
+<li>Translate UI designs into reusable React components and integrate them with backend APIs.</li>
+<li>Develop backend services and APIs using C# and ASP.NET Core.</li>
+<li>Design database tables, write SQL queries and manage migrations using SQL Server and PostgreSQL.</li>
+<li>Deploy and maintain applications using Microsoft Azure.</li>
+<li>Write unit and integration tests and troubleshoot software issues.</li>
+<li>Participate in code reviews, daily stand-ups and sprint planning.</li>
+<li>Prepare clear technical documentation for developed features.</li>
+<li>Collaborate with project managers, designers and engineers to understand requirements and deliver project milestones.</li>
+</ul>
+<p><strong>Required Qualifications &amp; Skills</strong></p>
+<ul>
+<li>Currently pursuing or recently completed a degree in Computer Science, Software Engineering, Information Technology or a related field.</li>
+<li>Good understanding of programming fundamentals, data structures and object-oriented programming.</li>
+<li>Experience with React, JavaScript or TypeScript and Tailwind CSS.</li>
+<li>Working knowledge of C# and .NET / ASP.NET Core.</li>
+<li>Understanding of relational databases and SQL.</li>
+<li>Familiarity with Git and version control.</li>
+<li>Good English communication skills and a willingness to learn.</li>
+</ul>
+<p><strong>Additional Skills</strong></p>
+<ul>
+<li>Experience with Microsoft Azure or Azure DevOps.</li>
+<li>Familiarity with CI/CD pipelines, Docker or GitHub Actions.</li>
+<li>Knowledge of Redux, React Query or similar libraries.</li>
+<li>Understanding of authentication and authorization technologies such as JWT, OAuth or Microsoft Entra ID.</li>
+<li>An interest in robotics, artificial intelligence, IoT or industrial automation.</li>
+</ul>
+<p><strong>What you'll gain</strong></p>
+<ul>
+<li>Hands-on experience working on real client-facing software projects.</li>
+<li>Exposure to robotics, artificial intelligence and industrial IoT technologies.</li>
+<li>Mentorship and regular feedback from experienced engineers.</li>
+<li>Practical experience across the complete software development lifecycle.</li>
+<li>Monthly internship allowance.</li>
+<li>Internship completion letter.</li>
+</ul>",4,21,79,Veyrion,https://www.veyrion.com,387,2026-12-16 16:32:45,2026-12-17
+16122,Call Centre Executive,"<p>About CyphLab</p>
+<p>CyphLab (Pvt) Ltd is a Sri Lankan company that designs, builds and launches mobile apps and web solutions for startups and businesses.</p>
+<p>About the Role</p>
+<p>We're looking for a Call Centre Executive to be the first voice our clients hear. You'll talk with clients about their mobile app and web projects and make sure every request reaches the right person on our team.</p>
+<p>What You'll Do</p>
+<ul>
+<li>Talk with clients by phone about their mobile app and web projects</li>
+<li>Answer client enquiries clearly and share project updates</li>
+<li>Pass client requests to the right people on our team</li>
+<li>Keep simple records of calls and follow-ups</li>
+</ul>
+<p>Who We're Looking For</p>
+<ul>
+<li>Clear spoken Sinhala and English</li>
+<li>Comfortable discussing apps and websites with clients</li>
+<li>Basic knowledge of the IT field is a plus</li>
+<li>Friendly, patient and professional</li>
+</ul>
+<p>How to Apply</p>
+<p>Send your CV to careers@cyphlab.com</p>",1,37,76,CyphLab (PVT) LTD,https://www.cyphlab.com,106,2026-12-16 16:00:22,2026-12-17
+16120,Intern - Program Coordination,"<ol>
+<li>Assist in organizing and facilitating training sessions and workshops.</li>
+<li>Coordinate online and physical training sessions.</li>
+<li>Work with trainers, training experts, clients, and internal teams.</li>
+<li>Support learner follow-up and engagement activities.</li>
+<li>Analyze learning reports and learning statistics, prepare reports, and share updates with stakeholders.</li>
+<li>Prepare post-training evaluation, attendance, progress reports, and training effectiveness summaries.</li>
+<li>Research new developments and emerging trends in talent development and learning technologies, and contribute new ideas.</li>
+<li>Share insights with product teams to help design and implement new features and modules in our education technology tools.</li>
+</ol>",4,20,79,Artin Solutions,https://artinglobal.com,146,2026-12-16 15:18:43,2026-12-17
+16119,Al & Automation Developer,"<p>Work with one of our international clients. The business brings the ideas and priorities; you work them out independently into Al solutions, fast. Over time, you will build things into the systems so that Al agents can fix issues in the background.</p>
+<p><strong>Key Responsibilities</strong></p>
+<ul>
+<li>Execute and ship fast: turn assignments into working solutions quickly</li>
+<li>Build with Al: use Al coding assistants and agents (e.g. Claude Code), then review and test what they produce</li>
+<li>Check relevance: ask whether it still makes sense, and flag it when it doesn't</li>
+<li>Fix the real cause, not just the symptom, and document what you build</li>
+<li>Learn and grow: keep up with Al, and speak up when something better exists and we should switch</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>Bachelor's Degree in Computer Science, IT or related (or equivalent experience) 1+ years of hands-on software development</li>
+<li>Juniors who want to grow are welcome</li>
+<li>Fluent spoken and written English</li>
+</ul>
+<p><strong>Must-Have Skills</strong></p>
+<ul>
+<li>Good programming skills in Python or TypeScript</li>
+<li>Basic understanding of REST APIs and SQL</li>
+<li>Hands-on with Al coding assistants and LLM APIs</li>
+<li>Working knowledge of Git</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Azure, MCP, RAG or Al agents, OAuth / Entra ID, security best practices, CI/CD, Business Central APIs</li>
+</ul>",1,18,79,Zeropoint,https://zeropoint.be/,291,2026-12-16 13:59:44,2026-12-17
+16118,Marketing & Business Development Executive,"<p><strong>Colombo 05, Sri Lanka</strong></p>
+<p>We are looking for a confident, proactive and technology-savvy individual to help promote our digital, web, software and AI solutions to local and international clients.</p>
+<p><strong>Key Responsibilities</strong></p>
+<ul>
+<li>Identify new business opportunities and generate qualified leads.</li>
+<li>Conduct outbound calls, client follow-ups and email outreach.</li>
+<li>Prepare and deliver compelling sales presentations.</li>
+<li>Understand client requirements and recommend suitable digital solutions.</li>
+<li>Support marketing campaigns and business development initiatives.</li>
+<li>Attend client meetings and on-site presentations.</li>
+<li>Stay informed about emerging technologies, AI and digital industry trends.</li>
+<li>Maintain accurate lead records and work towards measurable performance targets.</li>
+</ul>
+<p><strong>What We Are Looking For</strong></p>
+<ul>
+<li>1&#8211;3 years of experience in marketing, sales or business development.</li>
+<li>Excellent English communication and presentation skills.</li>
+<li>A good understanding of websites, e-commerce, digital marketing, software and emerging AI technologies.</li>
+<li>Confidence in approaching prospective clients and conducting sales calls.</li>
+<li>Strong research, negotiation and follow-up skills.</li>
+<li>Self-motivated, persistent and comfortable working in a performance-driven environment.</li>
+<li>A genuine interest in technology and continuous learning.</li>
+</ul>
+<p>Technical development or coding experience is not required. However, you must be able to understand technology solutions and confidently communicate their business value to potential clients.</p>
+<p><strong>Work Arrangement</strong></p>
+<ul>
+<li><strong>Location:</strong> Colombo 05</li>
+<li><strong>Position:</strong> Full-time, office-based</li>
+<li><strong>Remote working:</strong> Not available</li>
+<li>Candidates residing in Colombo or within reasonable commuting distance are preferred.</li>
+<li>Occasional travel to client premises for meetings and presentations will be required.</li>
+</ul>
+<p>Join an established technology company, working across web development, e-commerce, digital marketing, custom software and emerging AI solutions.</p>
+<p><strong>This role is ideal for someone who is ambitious, disciplined and enjoys the challenge of turning business opportunities into results.<br>Apply direct at https://tinyurl.com/yc2v36zh</strong></p>",1,40,79,Leapfrog Inc,http://lfi.one,39,2026-12-16 13:56:41,2026-12-17
+16117,Web Developer,"<p><strong>We're Hiring: Web Developer</strong></p>
+<p><strong>Company:</strong> Softvate Technology (Pvt) Ltd.</p>
+<p><strong>Position:</strong> Web Developer</p>
+<p><strong>Work Arrangement:</strong> Remote / Work From Home</p>
+<p><strong>Experience:</strong> 3+ Years</p>
+<p><strong>Employment Type:</strong> Full-Time</p>
+<p><strong>About Softvate</strong></p>
+<p>Softvate Technology (Pvt) Ltd. is a future-first software agency focused on building modern digital solutions for businesses. We work on real-world projects, including business websites, e-commerce platforms, web applications, and in-house software products.</p>
+<p>We're looking for a talented and passionate <strong>Web Developer</strong> to join our growing team and help us build high-quality digital experiences using modern web technologies and AI-powered development tools.</p>
+<p><strong>Key Responsibilities</strong></p>
+<ul>
+<li>Design, develop, and maintain modern websites and web applications.</li>
+<li>Work on international and local client projects as well as in-house products.</li>
+<li>Build responsive, user-friendly, and high-performance websites.</li>
+<li>Develop and integrate REST APIs and third-party services.</li>
+<li>Work with frontend and backend technologies to deliver complete solutions.</li>
+<li>Identify and resolve technical issues and improve application performance.</li>
+<li>Collaborate with the team and management to deliver projects on time.</li>
+<li>Use modern AI development tools to improve productivity and development workflows.</li>
+</ul>
+<p><strong>Requirements</strong></p>
+<ul>
+<li>Minimum 3+ years of professional web development experience.</li>
+<li>Strong knowledge of modern frontend and backend technologies.</li>
+<li>Hands-on experience with responsive web design and performance optimization.</li>
+<li>Good understanding of API development and third-party integrations.</li>
+<li>Strong problem-solving and communication skills.</li>
+<li>Ability to work independently and manage deadlines.</li>
+<li>Ability to work remotely with minimal supervision.</li>
+<li><strong>A strong portfolio demonstrating previous web development projects is required.</strong></li>
+</ul>
+<p><strong>Preferred Technical Skills</strong></p>
+<p>Experience with some or all of the following technologies:</p>
+<ul>
+<li>React.js</li>
+<li>Next.js</li>
+<li>Node.js</li>
+<li>Express.js</li>
+<li>MongoDB</li>
+<li>MySQL</li>
+<li>Tailwind CSS</li>
+</ul>
+<p>Familiarity with modern AI-powered development tools is an added advantage.</p>
+<p><strong>Why Join Softvate?</strong></p>
+<ul>
+<li>Attractive salary based on experience and technical skills.</li>
+<li>100% remote / work-from-home opportunity.</li>
+<li>Work on diverse local and international projects.</li>
+<li>Opportunity to work with modern technologies and AI tools.</li>
+<li>Career development and professional growth opportunities.</li>
+<li>Work directly with the management team.</li>
+</ul>
+<p><strong>How to Apply</strong></p>
+<p>Interested candidates are invited to apply through our official website:</p>
+<p><strong>Website: https://softvate.com/careers</strong><strong></strong></p>
+<p>Please include the following in your application:</p>
+<ol>
+<li>Updated CV / Resume.</li>
+<li>Portfolio or links to previously developed websites and applications.</li>
+<li>Expected monthly salary.</li>
+<li>Brief introduction about your experience and technical skills.</li>
+</ol>
+<p><strong>Please note:</strong> A strong portfolio and relevant professional experience are essential for this position.</p>
+<p><strong>Build the Future. Create Real Impact. Join Softvate.</strong></p>",1,42,76,Softvate Technologies,https://softvate.com,370,2026-12-16 09:54:44,2026-12-17
+16116,Virtual Assistant,"<p>&#128640; <strong>WE'RE HIRING! | Virtual Assistant</strong></p>
+<p><strong>Vision Designing is looking for a motivated and detail-oriented Virtual Assistant to join our growing team!</strong></p>
+<p>Are you passionate about customer communication, business operations, marketing and administration? This is an excellent opportunity for fresh graduates and early-career professionals to develop their careers in a professional working environment.</p>
+<p><strong>&#128188; Key Responsibilities</strong></p>
+<ul>
+<li><strong>Administrative &amp; Operations:</strong> Manage emails, maintain records, coordinate schedules and support daily business operations.</li>
+<li><strong>HR &amp; People Operations:</strong> Assist with recruitment, employee onboarding, documentation and HR administration.</li>
+<li><strong>Marketing &amp; Referral Development:</strong> Support social media management, email campaigns, LinkedIn outreach and marketing activities.</li>
+<li><strong>Customer Management &amp; Sales:</strong> Handle customer inquiries, maintain CRM records, manage follow-ups and coordinate sales activities.</li>
+<li><strong>Business Development:</strong> Research potential clients, maintain prospect databases and support business growth initiatives.</li>
+</ul>
+<p><strong>&#127919; Requirements</strong></p>
+<ul>
+<li><strong>Female candidates are strongly encouraged to apply.</strong></li>
+<li>Fresh graduates or candidates with up to 1 year of experience.</li>
+<li>Excellent written and spoken English communication skills.</li>
+<li>Strong verbal communication skills with clear pronunciation and familiarity with American English.</li>
+<li>Basic knowledge of Microsoft Office or Google Workspace.</li>
+<li>Understanding of CRM and customer relationship management.</li>
+<li>Interest in marketing, HR, administration and business development.</li>
+<li>Excellent organizational and multitasking abilities.</li>
+<li>Willingness to learn, take initiative and work independently.</li>
+</ul>
+<p><strong>&#128205; Job Information</strong></p>
+<ul>
+<li><strong>Position:</strong> Virtual Assistant</li>
+<li><strong>Work Arrangement:</strong> On-site</li>
+<li><strong>Experience:</strong> Freshers &#8211; 1 Year</li>
+<li><strong>Salary:</strong> Competitive, based on skills and experience.</li>
+</ul>
+<p><strong>&#128233; Interested in Joining Us?</strong></p>
+<p>Take the next step in your career!</p>
+<p>Send your updated CV to <strong>careers@visiondesigning.com</strong></p>
+<p><strong>Email Subject:</strong> Application &#8211; Virtual Assistant</p>
+<p><strong>Join Vision Designing and grow with us!</strong></p>",1,20,74,Vision Designing,https://visiondesigning.com/,175,2026-12-15 22:30:42,2026-12-17
